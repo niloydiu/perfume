@@ -1,0 +1,25 @@
+node_modules
+.env
+.env.local
+.DS_Store
+dist
+build
+.next
+*.log
+coverage
+.vscode
+
+# Additional common ignores
+.next/
+dist/
+build/
+coverage/
+*.local
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env.*
+/.idea
+/.parcel-cache
+/.turbo
